@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ganesan Kaviyasri, a Year 2 Information Technology student at Singapore Polytechnic who builds secure, tested full-stack web apps." />
+  <meta property="og:title" content="Ganesan Kaviyasri | Software Engineering Portfolio" />
+  <meta property="og:description" content="Full-stack projects with a focus on security and reliability." />
+  <meta property="og:image" content="images/profile.jpg" />
+  <meta name="theme-color" content="#FAFAF9" />
+  <title>Ganesan Kaviyasri | Software Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="nav-cta" data-talk>Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 00 HERO — silk cloth behind the content -->
+    <section class="hero section" id="home">
+      <canvas class="cloth" aria-hidden="true"></canvas>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 class="typed-h1">
+            <span class="sr-only">I build software that solves real problems.</span>
+            <span class="typed-stack" aria-hidden="true">
+              <span class="typed-ghost">I build software that <em class="serif">solves real problems.</em></span>
+              <span class="typed-live" data-typed><span>I build software that </span><em class="serif">solves real problems.</em></span>
+            </span>
+          </h1>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore my work <span aria-hidden="true">↗</span></a>
+            <a href="#contact" class="btn btn-secondary" data-talk>Let’s connect</a>
+          </div>
+          <dl class="hero-stats" aria-label="Highlights">
+            <div><dt>Projects built</dt><dd>10</dd></div>
+            <div><dt>AntSpark AI Buildathon</dt><dd>2nd</dd></div>
+            <div><dt>Graduating</dt><dd>2028</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-frame">
+            <img src="images/profile.jpg" alt="Ganesan Kaviyasri" class="profile-image" width="600" height="770" fetchpriority="high" onerror="this.classList.add('is-missing')">
+          </div>
+        </div>
+      </div>
+      <p class="scroll-hint"><span class="hint-desktop">Drag the silk, or scroll to discover</span><span class="hint-touch">Scroll to discover</span> <span aria-hidden="true">↓</span></p>
+    </section>
+
+    <!-- 01 ABOUT -->
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <p class="section-kicker">01 / ABOUT ME</p>
+        <h2>A little <span class="soft">about me.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="lead">I’m someone who enjoys exploring different interests, learning new things and taking on challenges.</p>
+          <p>My interest in technology has led me to explore software development, cybersecurity, AI and UI/UX. I enjoy building projects, experimenting with new ideas and figuring out how things work. I’m also someone who likes taking initiative, getting involved in new opportunities and learning beyond what’s expected.</p>
+          <p>Outside of technology, I enjoy watching movies, reading, spending time with friends and exploring cafés. Whether it’s discovering a new coffee spot, getting into a good book or spending time with people I enjoy being around, I appreciate having a balance between work and the things I love.</p>
+          <p>I like keeping busy, trying new things and making the most of the opportunities that come my way.</p>
+        </div>
+        <div class="about-photos reveal delay-1">
+          <figure class="snap"><img src="images/about/movie.jpg" alt="Two drinks raised in front of the cinema screen, with a ticket for The Odyssey in IMAX" loading="lazy"><figcaption>Movie days</figcaption></figure>
+          <figure class="snap"><img src="images/about/friends.jpg" alt="A selfie with three friends at an event, everyone making peace signs" loading="lazy"><figcaption>Friends</figcaption></figure>
+          <figure class="snap"><img src="images/about/reading.jpg" alt="A copy of Fourth Wing by Rebecca Yarros on a bed in the sunlight" loading="lazy"><figcaption>Reading</figcaption></figure>
+          <figure class="snap"><img src="images/about/keychains.jpg" alt="Four friends holding up matching plush keychains" loading="lazy"><figcaption>Exploring cafés</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="section-heading reveal">
+        <p class="section-kicker">02 / SKILLS</p>
+        <h2>Skills <span class="soft">&amp; tools.</span></h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-panel reveal">
+          <h3>Web apps, front to back</h3>
+          <p>Interfaces in React, APIs in Express, and Java web apps with J2EE.</p>
+          <div class="tag-list"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>Express.js</span><span>Java</span><span>J2EE / JSP</span><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+        </div>
+        <div class="skill-panel reveal delay-1">
+          <h3>Data &amp; deployment</h3>
+          <p>Schemas that make sense, and getting things running somewhere real.</p>
+          <div class="tag-list"><span>PostgreSQL</span><span>SQL</span><span>Prisma ORM</span><span>MySQL</span><span>Database Design</span><span>IndexedDB</span><span>Vercel</span><span>Neon</span><span>Google Cloud Storage</span><span>CI/CD</span></div>
+        </div>
+        <div class="skill-panel reveal delay-2">
+          <h3>Security &amp; quality</h3>
+          <p>Thinking like the person trying to break it, then testing it.</p>
+          <div class="tag-list"><span>OWASP Top 10</span><span>Authentication</span><span>Session Management</span><span>CSRF Protection</span><span>RBAC</span><span>Automated Testing</span><span>SDLC</span><span>Python</span><span>Figma</span></div>
+        </div>
+      </div>
+      <div class="tools-strip reveal">
+        <p>Tools I work with</p>
+        <div><span>Git</span><span>GitHub</span><span>VS Code</span><span>Eclipse</span><span>NetBeans</span><span>Postman</span><span>Figma</span><span>Notion</span></div>
+      </div>
+    </section>
+
+    <!-- 03 PROJECTS — glass pane sits on top until broken -->
+    <section class="section projects" id="projects">
+      <button class="glass-pane" type="button" aria-label="Show projects: click to break the glass">
+        <canvas aria-hidden="true"></canvas>
+        <span class="glass-fallback" aria-hidden="true">
+          <strong>Show projects</strong>
+          <span>Click anywhere to break the glass.</span>
+        </span>
+      </button>
+
+      <div class="section-heading reveal" id="projects-heading" tabindex="-1">
+        <p class="section-kicker">03 / PROJECTS</p>
+        <h2>Projects.</h2>
+        <p class="section-intro">Each one opens into a short case study: the problem, what I did, and the decisions I’d defend in an interview.</p>
+      </div>
+
+      <ol class="work-list" data-work></ol>
+
+      <div class="more-projects reveal">
+        <h3>More projects</h3>
+        <ul data-more></ul>
+      </div>
+    </section>
+
+    <!-- 04 EXPERIENCE & ACHIEVEMENTS -->
+    <section class="section experience" id="experience">
+      <div class="section-heading reveal">
+        <p class="section-kicker">04 / EXPERIENCE &amp; ACHIEVEMENTS</p>
+        <h2>Beyond the<br><span class="soft">classroom.</span></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2025 — Present</div>
+          <div class="timeline-body">
+            <h3>Diploma in Information Technology</h3>
+            <p class="timeline-place">Singapore Polytechnic · graduating 2028</p>
+            <p>Software engineering, databases, secure coding, cloud and professional communication, mostly through applied team projects.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2026</div>
+          <div class="timeline-body">
+            <h3>Buildathons &amp; STEM programmes</h3>
+            <p class="timeline-place">Ant International · United Women Singapore · AI Ready ASEAN</p>
+            <p>2nd place at the AntSpark AI for Good Buildathon with ANEXT Sentinel. STEMpowered Excellence Award. Certificate of Merit at the AI Ready ASEAN Youth Challenge. UWS Fintech, Explorer and STEMentorship programmes.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2026</div>
+          <div class="timeline-body">
+            <h3>Head of Events, SEED</h3>
+            <p class="timeline-place">Singapore Polytechnic</p>
+            <p>Ran events for SEED and helped organise a peer support session on frontend development.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-date">Earlier</div>
+          <div class="timeline-body">
+            <h3>Student Leadership</h3>
+            <p class="timeline-place">Student Ambassadors · Girls’ Basketball</p>
+            <p>Student Ambassadors Vice-President for Welfare and Girls’ Basketball Vice-Captain.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="certs reveal">
+        <h3 class="sub-heading">Certificates</h3>
+        <div class="cert-row" data-certs></div>
+      </div>
+
+    </section>
+
+    <!-- GOALS -->
+    <section class="section goals">
+      <div class="goal-card reveal">
+        <p class="section-kicker">WHAT I AM WORKING TOWARDS</p>
+        <h2>Becoming a software engineer who builds technology that matters.</h2>
+        <p>I’m looking for an internship where I can learn from experienced engineers, contribute to real products and keep growing through challenging work.</p>
+        <a href="#contact" class="btn btn-dark" data-talk>Start a conversation <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- 05 CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact-grid">
+        <div class="section-heading reveal">
+          <p class="section-kicker">05 / CONTACT</p>
+          <h2>Let’s create<br><span class="soft">something useful.</span></h2>
+          <p class="contact-intro">For internships, collaborations or project discussions, feel free to reach out.</p>
+        </div>
+        <div class="contact-card reveal delay-1">
+          <div class="contact-row contact-email">
+            <span>Email</span>
+            <a href="mailto:caviar15roe@gmail.com" data-talk><strong>caviar15roe@gmail.com</strong></a>
+            <button type="button" class="copy-btn" data-copy="caviar15roe@gmail.com">Copy</button>
+          </div>
+          <a href="https://www.linkedin.com/in/kaviya-sri-/" target="_blank" rel="noopener" class="contact-row"><span>LinkedIn</span><strong>Kaviya Sri</strong><b aria-hidden="true">↗</b></a>
+          <a href="https://github.com/kaviya-cs" target="_blank" rel="noopener" class="contact-row"><span>GitHub</span><strong>kaviya-cs</strong><b aria-hidden="true">↗</b></a>
+          <a href="https://www.youtube.com/@kayacodes" target="_blank" rel="noopener" class="contact-row"><span>YouTube</span><strong>Kaya Codes</strong><b aria-hidden="true">↗</b></a>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="contact-row" data-resume hidden><span>Resume</span><strong>Download PDF</strong><b aria-hidden="true">↓</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed and built by Ganesan Kaviyasri.</p>
+    <p>Silk: Verlet cloth, no libraries. © <span id="year"></span></p>
+  </footer>
+
+  <!-- Case study view -->
+  <dialog class="case" aria-labelledby="case-title">
+    <div class="case-inner">
+      <button class="case-close" type="button" aria-label="Close case study">×</button>
+      <div class="case-content"></div>
+    </div>
+  </dialog>
+
+  <!-- Image viewer -->
+  <dialog class="viewer" aria-label="Image viewer">
+    <button class="viewer-close" type="button" aria-label="Close">×</button>
+    <img alt="" />
+    <p class="viewer-caption"></p>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+
+  <!-- CONTACT POPUP: opened by Contact, Let's connect, Start a conversation and the email -->
+  <dialog class="talk" aria-labelledby="talk-title">
+    <div class="talk-art" aria-hidden="true"><img src="images/glass-art.jpg" alt=""></div>
+    <div class="talk-body">
+      <button type="button" class="talk-close" aria-label="Close">×</button>
+      <p class="talk-kicker">Contact</p>
+      <h2 id="talk-title">Let’s talk.</h2>
+      <form class="talk-form" novalidate>
+        <label class="sr-only" for="talk-name">Your name</label>
+        <input id="talk-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+        <label class="sr-only" for="talk-email">Your email</label>
+        <input id="talk-email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+        <label class="sr-only" for="talk-msg">What are you working on?</label>
+        <textarea id="talk-msg" name="message" rows="4" placeholder="What are you working on?" required></textarea>
+        <button type="submit" class="talk-send">Open email draft <span aria-hidden="true">↗</span></button>
+        <p class="talk-error" role="alert" hidden>Please fill in all three so I know how to reply.</p>
+      </form>
+      <div class="talk-foot">
+        <p>Or reach me directly</p>
+        <button type="button" class="talk-chip" data-copy="caviar15roe@gmail.com"><span>caviar15roe@gmail.com</span><i aria-hidden="true">⧉</i></button>
+        <div class="talk-links">
+          <a href="https://www.linkedin.com/in/kaviya-sri-/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/kaviya-cs" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="cloth.js"></script>
+  <script src="shatter.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

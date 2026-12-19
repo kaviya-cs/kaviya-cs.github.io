@@ -342,7 +342,7 @@ h3 { letter-spacing: -.035em; }
 .copy-btn { border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: .35rem .8rem; font-size: .8rem; font-weight: 700; cursor: pointer; }
 .copy-btn:hover { background: var(--lilac); }
 .availability { margin-top: 1.5rem; display: flex; align-items: center; gap: .75rem; font-size: .9rem; }
-footer { position: relative; z-index: 1; padding: 2rem var(--gutter); display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .85rem; }
+footer { position: relative; z-index: 1; padding: 2rem var(--gutter); display: flex; justify-content: center; text-align: center; gap: 1rem; color: var(--muted); font-size: .85rem; }
 footer p { margin: 0; }
 
 /* ---------- viewer + toast ---------- */
